@@ -1,0 +1,144 @@
+{
+  "/Sns": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Sns/ProductEventsTopic": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "topicName": "*"
+      }
+    }
+  ],
+  "/Sns/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+      ]
+    }
+  ],
+  "/Sns/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+      ]
+    }
+  ],
+  "/Sns/ProductEventsTopic/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductEventsTopic2164919A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Topic2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Sns/ProductEventsTopic/wpnfortini@gmail.com": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "topic": "*",
+        "endpoint": "*",
+        "protocol": "email-json",
+        "filterPolicy": "*",
+        "filterPolicyWithMessageBody": "*",
+        "deadLetterQueue": "*"
+      }
+    }
+  ],
+  "/Sns/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Sns/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Sns/Exports/Output{\"Ref\":\"ProductEventsTopic2164919A\"}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ExportsOutputRefProductEventsTopic2164919A1EE23678"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Sns/ProductEventsTopic/wpnfortini@gmail.com/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ProductEventsTopicwpnfortinigmailcomE7EB8CF0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.addSubscription in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ]
+}

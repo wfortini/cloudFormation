@@ -1,0 +1,20 @@
+{
+  "version": "53.0.0",
+  "files": {
+    "be8194f75841c0fded3cd02a157ebf15721f1a88c74ea9fb69215750da40413f": {
+      "displayName": "Cluster Template",
+      "source": {
+        "path": "Cluster.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-6df909f1": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "be8194f75841c0fded3cd02a157ebf15721f1a88c74ea9fb69215750da40413f.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}

@@ -1,0 +1,562 @@
+{
+  "/Vpc": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "maxAzs": "*",
+        "natGateways": "*"
+      }
+    }
+  ],
+  "/Vpc/Custom::VpcRestrictDefaultSGCustomResourceProvider": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+      "data": true
+    }
+  ],
+  "/Vpc/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+      ]
+    }
+  ],
+  "/Vpc/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01F824461A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet1": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": true,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": true,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {}
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet2": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": true,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": true,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {}
+    }
+  ],
+  "/Vpc/Vpc01/IsolatedSubnet1": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": false,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": false,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    }
+  ],
+  "/Vpc/Vpc01/IsolatedSubnet2": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": false,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": false,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    }
+  ],
+  "/Vpc/Vpc01/IGW": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01IGWE5584F53"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/VPCGW": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01VPCGWF44E95B8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/RestrictDefaultSecurityGroupCustomResource": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    }
+  ],
+  "/Vpc/Custom::VpcRestrictDefaultSGCustomResourceProvider/Role": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomVpcRestrictDefaultSGCustomResourceProviderRole26592FE0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+      ]
+    }
+  ],
+  "/Vpc/Custom::VpcRestrictDefaultSGCustomResourceProvider/Handler": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomVpcRestrictDefaultSGCustomResourceProviderHandlerDC833E5E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+      ]
+    }
+  ],
+  "/Vpc/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Vpc/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Vpc/Exports/Output{\"Fn::GetAtt\":[\"Vpc01F824461A\",\"DefaultSecurityGroup\"]}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ExportsOutputFnGetAttVpc01F824461ADefaultSecurityGroupB47B3935"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Vpc/Exports/Output{\"Ref\":\"Vpc01PublicSubnet1Subnet52644D7B\"}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ExportsOutputRefVpc01PublicSubnet1Subnet52644D7B09B79E25"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Vpc/Exports/Output{\"Ref\":\"Vpc01PublicSubnet2Subnet7A06BCF4\"}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ExportsOutputRefVpc01PublicSubnet2Subnet7A06BCF487C69B65"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Vpc/Exports/Output{\"Ref\":\"Vpc01F824461A\"}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ExportsOutputRefVpc01F824461A2A0E15F5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01PublicSubnet1Subnet52644D7B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01PublicSubnet1RouteTable902FF084"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01PublicSubnet1RouteTableAssociationF05BA358"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet1/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01PublicSubnet1DefaultRoute0A463A3C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:197 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...new Vpc2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01PublicSubnet2Subnet7A06BCF4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01PublicSubnet2RouteTableF1877DF3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01PublicSubnet2RouteTableAssociationAE879AA9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/PublicSubnet2/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01PublicSubnet2DefaultRoute88033A37"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:197 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...new Vpc2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/IsolatedSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01IsolatedSubnet1Subnet0E43282E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:262 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/IsolatedSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01IsolatedSubnet1RouteTable58DE5E81"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:262 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/IsolatedSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01IsolatedSubnet1RouteTableAssociation4E41504F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:262 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/IsolatedSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01IsolatedSubnet2Subnet0C4F7127"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:262 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/IsolatedSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01IsolatedSubnet2RouteTableD19D4EE1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:262 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/IsolatedSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01IsolatedSubnet2RouteTableAssociation3558B388"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:262 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Vpc/Vpc01/RestrictDefaultSecurityGroupCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc01RestrictDefaultSecurityGroupCustomResourceDCE93E07"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+      ]
+    }
+  ]
+}

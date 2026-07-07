@@ -1,0 +1,113 @@
+{
+  "/Cluster": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Cluster/Cluster": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "clusterName": "*",
+        "vpc": "*"
+      }
+    }
+  ],
+  "/Cluster/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+      ]
+    }
+  ],
+  "/Cluster/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+      ]
+    }
+  ],
+  "/Cluster/Cluster/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ClusterEB0386A7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Cluster/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Cluster/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Cluster/Exports/Output{\"Ref\":\"ClusterEB0386A7\"}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ExportsOutputRefClusterEB0386A796A0E3FE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+      ]
+    }
+  ]
+}
