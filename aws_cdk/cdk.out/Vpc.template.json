@@ -450,7 +450,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "7fa1e366ee8a9ded01fc355f704cff92bfd179574e6f9cfee800a3541df1b200.zip"
+     "S3Key": "02b51ab524e7bcf8f477de3e71e5f9a72e448301b26ba62e9e75a14f9c55a093.zip"
     },
     "Timeout": 900,
     "MemorySize": 128,
@@ -461,7 +461,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Description": "Lambda function for removing all inbound/outbound rules from the VPC default security group"
    },
    "DependsOn": [
@@ -469,14 +469,14 @@
    ],
    "Metadata": {
     "aws:cdk:path": "Vpc/Custom::VpcRestrictDefaultSGCustomResourceProvider/Handler",
-    "aws:asset:path": "asset.7fa1e366ee8a9ded01fc355f704cff92bfd179574e6f9cfee800a3541df1b200",
+    "aws:asset:path": "asset.02b51ab524e7bcf8f477de3e71e5f9a72e448301b26ba62e9e75a14f9c55a093",
     "aws:asset:property": "Code"
    }
   },
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/+2UQWvCQBCFf4t7lDVVoQreYg4lpaBo8VApZbIZdWqyG3ZnY23wv5eaWKHQm4ccetqZt7OPj+Uxw2B4Pw76HTi4nkr3vYySoFoyqL2Eg3tDNQyqVaHWlcjhI/x0YiK6QgoN/ACMBzjWyulVRhu9mkdy7pOM1NInGnldCSiBMkgoIz6+GI3N+7JQcdrUilI7zYzaN30ORW0SFzP9BF6rnZiw9SgFFeUo+jUOztFWx0U5CtPUonMzHVkEJqNrNNkSitaAtIOijkwdlO9qYTzjMyQZXvWrFjpnFJ0Nfobl3FIJjDcP2wYy14Lv/ce4FcY5arFmtBovi6tZWE0XMoPa5aj5JBfojLcKZeQdm/zSrkVXnI3+uJ9bU1KKdgoOZegc8pJhS3p7ko9Qwt1gHPSDQb/z7oh61mumHINFfX4BQDSrq4cFAAA="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/+2UMW/CMBCFfwseK5OSDAxsIUOVqhIRVAxFVXVxDnBJ7Mh3DqUR/70qCUWq1I2BoZPvns9Pn6yni4JoHAajAexpqIrdsNR50C4Y1E7Cnt5QRUG7rNWqFRV8xJ8kJuJOSGGAH4BxD4dOOb7KZG2WWSIzn5daLXxukFetgAZ0CbkuNR9erMH+fVOrtOhrpQs3La3a9X0FdWeS1jPzBN6orZiw8yiFrptx8msciPTGpHUzjovCIdHMJA6BtTUdmrwRipsBuQ2KLjJdUL6rufWMz5CXeNEvWkxklT4Z/AzLzOkGGK8etjWUdAPf+49xLYxT1FLD6AyeF1e/sPouZga1rdDwUc6RrHcKZeKJbXVuV+JOnIz+uM+cbXSBbgqEMiZCXjBstNkc5SM0cB+FwSgIw8E7aT103rCuMJh35xfoESOHhwUAAA=="
    },
    "Metadata": {
     "aws:cdk:path": "Vpc/CDKMetadata/Default"

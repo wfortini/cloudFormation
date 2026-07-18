@@ -1,16 +1,16 @@
 {
-  "version": "53.0.0",
+  "version": "54.0.0",
   "files": {
-    "0925f885b270c71a870778bce511ac64f431f852d4a2a987aeaa441d86d67c4b": {
+    "4857bbea7c5e32cb3a991c5bcbcb5a0c4619cd698036c793b925d984478b610e": {
       "displayName": "Rds Template",
       "source": {
         "path": "Rds.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-e3b950f1": {
+        "current_account-current_region-d1c8cbf0": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "0925f885b270c71a870778bce511ac64f431f852d4a2a987aeaa441d86d67c4b.json",
+          "objectKey": "4857bbea7c5e32cb3a991c5bcbcb5a0c4619cd698036c793b925d984478b610e.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

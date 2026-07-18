@@ -25,7 +25,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/02OwUoDQRBEvyV9DLOTTUACOepNVNQEPIhIZ6ajncxOL9O9CbLsv4sxgT0VVfUOb+EXN0tfT/CkVYiHKvHW92vDcHB40k/N6vuNtBzee7C/fMKGYAVTGD7c3S6fP7futhoKt8aSr+AZckA5tsLZLrUtYhIkwQqoQU7VXiWDgx0no/IsicPPBR1Pb2zfj6SKX3Qr8UpEwvhAZlReOurGWmOhYXD3eMTZfOlrP68ne2WuSpeNG/Kv//kL8HMrCQcBAAA="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/02OsU7DQBBEvyVbovMRu6BICR0iCAgSBYrQ5m5DNjnfWrdrImT53yNCIrkazcwrXuObu9rPZ3jUKsRDlXjjh5VhODg86pdm9cO7dBw+B7C/fMaWYAE3MK7dwzafP7fqNxoKd8aSr+AZckA5dsLZLrUrYhIkwQKoRU7VXiWDgy0no/IiicPvBZ1OH2y7JaniN91LvBKRMD6RGZXXnvqp1lRoHN0j/uBtU/u5r+vZXpmr0mfjlvzbf54AXY34XQcBAAA="
    },
    "Metadata": {
     "aws:cdk:path": "Sns/CDKMetadata/Default"

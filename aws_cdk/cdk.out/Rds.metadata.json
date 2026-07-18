@@ -3,12 +3,29 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "aws:cdk:warning",
+      "data": "No cross-stack-reference strength configured, defaulting to \"strong\". We recommend you set feature flag \"@aws-cdk/core:defaultCrossStackReferences\" to \"both\", then deploy everywhere, then set it to \"weak\". Alternatively, set it to \"strong\" explicitly to lock in the current producer-protecting behavior. (See: https://github.com/aws/aws-cdk/blob/main/packages/aws-cdk-lib/README.md#reference-strength) [ack: @aws-cdk/core:crossStackReferencesDefaultStrong]",
+      "trace": [
+        "Annotations.addMessage (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3441)",
+        "Annotations.addWarningV2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2129)",
+        "resolveValue (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:6065)",
+        "resolveReferences (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:4778)",
+        "prepareApp (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/private/prepare-app.js:1:1514)",
+        "synthesize (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/private/synthesis.js:1:3701)",
+        "App.synth (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/stage.js:1:4636)",
+        "App.synth (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/app.js:1:4814)",
+        "/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:55650",
+        "Kernel._Kernel_ensureSync (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:71267)",
+        "Kernel.invoke (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:55595)",
+        "KernelHost.processRequest (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:228006)",
+        "KernelHost.run (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:226990)",
+        "Immediate._onImmediate (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:227034)",
+        "process.processImmediate (node:internal/timers:504:21)"
       ]
     }
   ],
@@ -20,12 +37,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -70,12 +83,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -87,12 +96,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -104,8 +109,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...App.synth in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -117,8 +122,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...App.synth in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -130,14 +135,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...MutableImport.addIngressRule in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
-        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
-        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -165,13 +164,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new DatabaseInstance2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -183,10 +177,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...App.synth in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
-        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
-        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -198,10 +190,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...App.synth in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
-        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
-        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -213,11 +203,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new DatabaseInstance2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ]

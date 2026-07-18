@@ -3,12 +3,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -29,8 +25,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...App.synth in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -42,8 +38,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...App.synth in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)"
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -55,13 +51,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new LogGroup2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -83,13 +74,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -101,13 +87,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "...node internals..."
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -138,40 +119,40 @@
       "type": "aws:cdk:warning",
       "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to come start (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
       "trace": [
-        "Annotations.addMessage (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2399)",
-        "Annotations.addWarningV2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:1087)",
-        "new BaseService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ecs\\lib\\base\\base-service.js:1:13563)",
-        "new BaseService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\no-box-stack-traces.js:1:345)",
-        "new FargateService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ecs\\lib\\fargate\\fargate-service.js:1:6805)",
-        "new FargateService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:855)",
-        "new ApplicationLoadBalancedFargateService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ecs-patterns\\lib\\fargate\\application-load-balanced-fargate-service.js:1:6392)",
-        "new ApplicationLoadBalancedFargateService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:855)",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "process.processImmediate (node:internal/timers:478:21)"
+        "Annotations.addMessage (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3441)",
+        "Annotations.addWarningV2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2129)",
+        "new BaseService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14671)",
+        "new BaseService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:345)",
+        "new FargateService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:7829)",
+        "new FargateService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:855)",
+        "new ApplicationLoadBalancedFargateService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ecs-patterns/lib/fargate/application-load-balanced-fargate-service.js:1:7416)",
+        "new ApplicationLoadBalancedFargateService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:855)",
+        "Kernel._Kernel_create (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:62551)",
+        "Kernel.create (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:53289)",
+        "KernelHost.processRequest (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:228006)",
+        "KernelHost.run (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:226990)",
+        "Immediate._onImmediate (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:227034)",
+        "process.processImmediate (node:internal/timers:504:21)"
       ]
     },
     {
       "type": "aws:cdk:warning",
       "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
       "trace": [
-        "Annotations.addMessage (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2399)",
-        "Annotations.addWarningV2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:1087)",
-        "new BaseService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ecs\\lib\\base\\base-service.js:1:14478)",
-        "new BaseService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\no-box-stack-traces.js:1:345)",
-        "new FargateService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ecs\\lib\\fargate\\fargate-service.js:1:6805)",
-        "new FargateService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:855)",
-        "new ApplicationLoadBalancedFargateService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\aws-ecs-patterns\\lib\\fargate\\application-load-balanced-fargate-service.js:1:6392)",
-        "new ApplicationLoadBalancedFargateService2 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-kernel-ngYPr2\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:855)",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)",
-        "Immediate._onImmediate (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211987)",
-        "process.processImmediate (node:internal/timers:478:21)"
+        "Annotations.addMessage (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3441)",
+        "Annotations.addWarningV2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2129)",
+        "new BaseService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16295)",
+        "new BaseService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:345)",
+        "new FargateService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:7829)",
+        "new FargateService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:855)",
+        "new ApplicationLoadBalancedFargateService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ecs-patterns/lib/fargate/application-load-balanced-fargate-service.js:1:7416)",
+        "new ApplicationLoadBalancedFargateService2 (/tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:855)",
+        "Kernel._Kernel_create (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:62551)",
+        "Kernel.create (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:53289)",
+        "KernelHost.processRequest (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:228006)",
+        "KernelHost.run (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:226990)",
+        "Immediate._onImmediate (/tmp/jsii-java-runtime17963190522157166656/lib/program.js:1:227034)",
+        "process.processImmediate (node:internal/timers:504:21)"
       ]
     },
     {
@@ -187,10 +168,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...App.synth in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
-        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
-        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -202,10 +181,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...App.synth in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
-        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
-        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -217,11 +194,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -322,11 +296,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -374,11 +345,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -415,9 +383,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -455,9 +422,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -542,9 +508,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)",
-        "Kernel.create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:52004)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -597,8 +562,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
-        "Kernel._Kernel_create (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:61273)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -636,11 +601,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...WrappedClass.autoScaleTaskCount in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
-        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
-        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ],
@@ -652,12 +614,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "...ScalableTaskCount.scaleOnCpuUtilization in aws-cdk-lib...",
-        "C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:543 (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:5434)",
-        "Kernel._Kernel_ensureSync (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:69992)",
-        "Kernel.invoke (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:54294)",
-        "KernelHost.processRequest (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:212888)",
-        "KernelHost.run (C:\\Users\\WELLIN~1\\AppData\\Local\\Temp\\jsii-java-runtime14698297230182675402\\lib\\program.js:1:211943)"
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
   ]
