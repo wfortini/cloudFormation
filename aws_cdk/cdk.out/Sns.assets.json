@@ -1,16 +1,16 @@
 {
   "version": "54.0.0",
   "files": {
-    "555afc3658cba1b4129d93468abc5c9298bfa5a6c87b7a2ac85594a9653cb647": {
+    "ed1a1ed3ad6d862a817e585f86cbe0069f8262582716d6a169d6123545585e63": {
       "displayName": "Sns Template",
       "source": {
         "path": "Sns.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-bc0f4b05": {
+        "current_account-current_region-d8d1dd68": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "555afc3658cba1b4129d93468abc5c9298bfa5a6c87b7a2ac85594a9653cb647.json",
+          "objectKey": "ed1a1ed3ad6d862a817e585f86cbe0069f8262582716d6a169d6123545585e63.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

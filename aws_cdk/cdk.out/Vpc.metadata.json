@@ -310,7 +310,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -324,7 +324,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -338,7 +338,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -352,7 +352,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:208 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:208 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib, jsii runtime..."
       ]
@@ -366,7 +366,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -380,7 +380,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -394,7 +394,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:268 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -408,7 +408,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:208 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:208 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib, jsii runtime..."
       ]
@@ -422,7 +422,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -436,7 +436,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -450,7 +450,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -464,7 +464,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -478,7 +478,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -492,7 +492,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../tmp/jsii-kernel-Rr9gSK/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
+        ".../tmp/jsii-kernel-8f5lBs/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:272 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]

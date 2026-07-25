@@ -8,7 +8,7 @@ plugins {
 //TODO - esse valor deve ser o mesmo do seu Docker Hub ID
 group = 'wfortini21'
 //TODO - aqui é o lugar onde se configura a tag da imagem Docker a ser gerada
-version = '1.0.0'
+version = '5.0.0'
 
 java {
 	sourceCompatibility = '17'
@@ -25,9 +25,9 @@ dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-web'
 	implementation 'org.springframework.boot:spring-boot-starter-actuator'
 
-	implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
-	implementation group: 'org.mariadb.jdbc', name: 'mariadb-java-client', version: '2.7.0'
-	implementation group: 'com.amazonaws', name: 'aws-java-sdk-sns', version: '1.11.613'
+	//implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+	//implementation group: 'org.mariadb.jdbc', name: 'mariadb-java-client', version: '2.7.0'
+	//implementation group: 'com.amazonaws', name: 'aws-java-sdk-sns', version: '1.11.613'
 
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 }
